@@ -26,8 +26,8 @@ applications_collection = db["applications"]
 support_collection = db["support_requests"]
 
 # Telegram Configuration
-TELEGRAM_BOT_TOKEN = "9018593139:AAEMSOh_2xsdjIHJcMhOKSJTCDgEjfPqCXI"
-TELEGRAM_ADMIN_CHAT_ID = "8965398913"
+TELEGRAM_BOT_TOKEN = "9049297524:AAHRywHSGRQg3uNm0utBHyNYq59yDxKYP4U"
+TELEGRAM_ADMIN_CHAT_ID = "6558384338"
 
 APPROVE_STATUS_MAP = {
     "pin": "Stage1_Approved",
